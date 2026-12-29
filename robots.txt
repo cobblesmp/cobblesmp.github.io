@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://cobblesmp.github.io/sitemap.xml
+Sitemap: https://cobblesmp.uk/sitemap.xml
